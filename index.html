@@ -1,1160 +1,563 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MBA em Marketing Estratégico | FACE/UFG - Turma 2026</title>
-    <meta name="description" content="MBA em Marketing Estratégico da Faculdade de Administração, Ciências Contábeis e Ciências Econômicas da UFG. Inscrições abertas para a Turma 2026.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --primary: #003366;
-            --primary-light: #004d99;
-            --accent: #e8a500;
-            --accent-light: #f5c842;
-            --dark: #1a1a2e;
-            --gray-900: #111827;
-            --gray-700: #374151;
-            --gray-500: #6b7280;
-            --gray-300: #d1d5db;
-            --gray-100: #f3f4f6;
-            --white: #ffffff;
-            --gradient-hero: linear-gradient(135deg, #003366 0%, #001a33 50%, #0a0a1a 100%);
-            --gradient-accent: linear-gradient(135deg, #e8a500, #f5c842);
-            --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
-            --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
-            --shadow-lg: 0 10px 40px rgba(0,0,0,0.12);
-            --shadow-xl: 0 20px 60px rgba(0,0,0,0.15);
-            --radius: 12px;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MBA em Marketing Estratégico | FACE/UFG | Turma 4</title>
+<meta name="claude:search" content="Landing page de captação de um MBA em Marketing Estratégico de universidade federal, com a identidade visual do HI-Lab em azul, preto e off-white. Voltada a recém-formados e analistas. Apresenta pilares do curso, coordenação, projeto piloto no lugar do TCC, trilha de workshops de IA, grade, formato, investimento, etapas de inscrição e perguntas frequentes. Página de curso de pós-graduação, site de MBA.">
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+<meta name="description" content="MBA em Marketing Estratégico da UFG. Ferramentas aplicadas, trilha de IA, rede de contatos e um piloto real para o seu portfólio no lugar do TCC. Turma 4 começa em 12 de março de 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E1418; --ink-2:#1A2229; --paper:#F5F4F1; --white:#FFFFFF;
+  --blue:#0B5BFF; --blue-dark:#0847CC; --muted:#5B6470; --muted-dark:#9AA3AD;
+  --line:#E3E1DB; --line-dark:#2A333B;
+  --display:'Archivo',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.08;letter-spacing:-.02em}
+.eyebrow{font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.eyebrow::before{content:"";width:28px;height:8px;background:var(--blue)}
+section{padding:104px 0}
+.section-head{max-width:760px;margin-bottom:56px}
+.section-head h2{font-size:clamp(32px,4.4vw,52px);font-weight:900}
+.section-head p{margin-top:18px;font-size:19px;color:var(--muted)}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .section-head p{color:var(--muted-dark)}
+.white{background:var(--white)}
 
-        html { scroll-behavior: smooth; }
+/* Brand signal bar: the fading blue segments from the HI-Lab mark */
+.signal{display:flex;align-items:center;gap:10px;height:14px}
+.signal i{display:block;height:100%;background:var(--blue)}
+.signal i:nth-child(1){width:120px}.signal i:nth-child(2){width:42px}.signal i:nth-child(3){width:28px}
+.signal i:nth-child(4){width:18px}.signal i:nth-child(5){width:12px}.signal i:nth-child(6){width:8px}.signal i:nth-child(7){width:5px}
 
-        body {
-            font-family: 'Inter', -apple-system, sans-serif;
-            color: var(--gray-700);
-            line-height: 1.7;
-            background: var(--white);
-            overflow-x: hidden;
-        }
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:16px;letter-spacing:.01em;text-decoration:none;padding:18px 28px;border:2px solid transparent;transition:background .15s,color .15s,border-color .15s}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--blue-dark)}
+.btn-ghost{border-color:currentColor}
+.btn-ghost:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:var(--blue)}
+.btn .arrow{font-size:20px;line-height:1}
 
-        /* ==================== NAVIGATION ==================== */
-        .nav {
-            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-            background: rgba(0, 51, 102, 0.95);
-            backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-            transition: all 0.3s ease;
-        }
-        .nav.scrolled {
-            background: rgba(0, 51, 102, 0.98);
-            box-shadow: 0 4px 30px rgba(0,0,0,0.2);
-        }
-        .nav-inner {
-            max-width: 1200px; margin: 0 auto;
-            padding: 0 24px;
-            display: flex; justify-content: space-between; align-items: center;
-            height: 70px;
-        }
-        .nav-brand {
-            display: flex; align-items: center; gap: 12px;
-            text-decoration: none; color: var(--white);
-        }
-        .nav-brand-icon {
-            width: 40px; height: 40px;
-            background: var(--gradient-accent);
-            border-radius: 10px;
-            display: flex; align-items: center; justify-content: center;
-            font-weight: 800; font-size: 16px; color: var(--primary);
-        }
-        .nav-brand-text { font-weight: 700; font-size: 15px; letter-spacing: -0.3px; }
-        .nav-links { display: flex; gap: 8px; align-items: center; }
-        .nav-links a {
-            color: rgba(255,255,255,0.8); text-decoration: none;
-            font-size: 13px; font-weight: 500; padding: 8px 14px;
-            border-radius: 8px; transition: all 0.2s;
-        }
-        .nav-links a:hover { color: var(--white); background: rgba(255,255,255,0.1); }
-        .nav-cta {
-            background: var(--gradient-accent) !important;
-            color: var(--primary) !important; font-weight: 700 !important;
-            padding: 10px 20px !important;
-        }
-        .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 4px 15px rgba(232,165,0,0.4); }
-        .mobile-toggle {
-            display: none; background: none; border: none; cursor: pointer;
-            width: 32px; height: 32px; position: relative;
-        }
-        .mobile-toggle span {
-            display: block; width: 22px; height: 2px; background: var(--white);
-            position: absolute; left: 5px; transition: all 0.3s;
-        }
-        .mobile-toggle span:nth-child(1) { top: 8px; }
-        .mobile-toggle span:nth-child(2) { top: 15px; }
-        .mobile-toggle span:nth-child(3) { top: 22px; }
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(14,20,24,.96);backdrop-filter:blur(8px);color:var(--paper);border-bottom:1px solid var(--line-dark)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand svg{height:28px;width:44px;flex:none}
+.brand span{font-family:var(--display);font-weight:800;font-size:15px;line-height:1.15}
+.brand small{display:block;font-family:var(--body);font-weight:500;font-size:12px;color:var(--muted-dark)}
+.nav-links{display:flex;align-items:center;gap:22px;white-space:nowrap}
+.nav-links a{text-decoration:none;font-size:14px;font-weight:500;color:var(--muted-dark)}
+.nav-links a:hover{color:var(--paper)}
+.nav-links .btn{padding:11px 18px;font-size:14px;color:#fff}
+.menu-btn{display:none;background:none;border:0;color:var(--paper);font-size:26px;cursor:pointer}
 
-        /* ==================== HERO ==================== */
-        .hero {
-            min-height: 100vh;
-            background: var(--gradient-hero);
-            display: flex; align-items: center;
-            position: relative; overflow: hidden;
-            padding: 120px 24px 80px;
-        }
-        .hero::before {
-            content: ''; position: absolute; inset: 0;
-            background: radial-gradient(circle at 70% 30%, rgba(232,165,0,0.08) 0%, transparent 50%),
-                        radial-gradient(circle at 20% 80%, rgba(0,77,153,0.15) 0%, transparent 50%);
-        }
-        .hero-pattern {
-            position: absolute; inset: 0; opacity: 0.03;
-            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-        }
-        .hero-inner {
-            max-width: 1200px; margin: 0 auto; width: 100%;
-            display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
-            position: relative; z-index: 2;
-        }
-        .hero-badge {
-            display: inline-flex; align-items: center; gap: 8px;
-            background: rgba(232,165,0,0.15); border: 1px solid rgba(232,165,0,0.3);
-            padding: 8px 16px; border-radius: 50px;
-            color: var(--accent-light); font-size: 13px; font-weight: 600;
-            margin-bottom: 24px; letter-spacing: 0.5px;
-        }
-        .hero-badge .pulse {
-            width: 8px; height: 8px; background: var(--accent);
-            border-radius: 50%; animation: pulse 2s infinite;
-        }
-        @keyframes pulse {
-            0%, 100% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.5; transform: scale(1.5); }
-        }
-        .hero h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(36px, 5vw, 56px);
-            font-weight: 700; color: var(--white);
-            line-height: 1.15; margin-bottom: 20px;
-        }
-        .hero h1 span { color: var(--accent-light); }
-        .hero-subtitle {
-            font-size: 18px; color: rgba(255,255,255,0.7);
-            line-height: 1.7; margin-bottom: 32px; max-width: 500px;
-        }
-        .hero-stats {
-            display: flex; gap: 32px; margin-bottom: 40px;
-            padding: 24px 0; border-top: 1px solid rgba(255,255,255,0.1);
-        }
-        .hero-stat-value {
-            font-size: 28px; font-weight: 800; color: var(--accent-light);
-            display: block;
-        }
-        .hero-stat-label {
-            font-size: 12px; color: rgba(255,255,255,0.5);
-            text-transform: uppercase; letter-spacing: 1px; margin-top: 4px;
-        }
-        .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
-        .btn {
-            display: inline-flex; align-items: center; gap: 8px;
-            padding: 16px 32px; border-radius: 10px;
-            font-size: 15px; font-weight: 700; text-decoration: none;
-            transition: all 0.3s ease; cursor: pointer; border: none;
-        }
-        .btn-primary {
-            background: var(--gradient-accent); color: var(--primary);
-            box-shadow: 0 4px 20px rgba(232,165,0,0.3);
-        }
-        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(232,165,0,0.4); }
-        .btn-outline {
-            background: transparent; color: var(--white);
-            border: 2px solid rgba(255,255,255,0.3);
-        }
-        .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.05); }
+/* Hero */
+.hero{background:var(--ink);color:var(--paper);padding:88px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end}
+.tag{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line-dark);padding:8px 14px;font-size:14px;font-weight:600;margin-bottom:28px}
+.tag b{width:8px;height:8px;background:var(--blue);display:block}
+.hero h1{font-size:clamp(40px,6.2vw,78px);font-weight:900}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero-lead{font-size:20px;color:#C9CED4;max-width:620px;margin:28px 0 36px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-note{margin-top:20px;font-size:14px;color:var(--muted-dark)}
+.hero-facts{border-left:1px solid var(--line-dark);padding-left:32px;display:grid;gap:26px;padding-bottom:8px}
+.fact strong{display:block;font-family:var(--display);font-weight:900;font-size:34px;line-height:1}
+.fact span{font-size:14px;color:var(--muted-dark)}
+.hero-mark{margin-top:72px;display:flex;align-items:center;gap:24px;padding:22px 0;border-top:1px solid var(--line-dark);font-size:14px;color:var(--muted-dark)}
+.hero-mark .signal{flex:1;justify-content:flex-end}
 
-        .hero-card {
-            background: rgba(255,255,255,0.05);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255,255,255,0.1);
-            border-radius: 20px; padding: 40px;
-            position: relative;
-        }
-        .hero-card-header {
-            font-size: 13px; text-transform: uppercase; letter-spacing: 2px;
-            color: var(--accent-light); font-weight: 700; margin-bottom: 24px;
-        }
-        .info-item {
-            display: flex; align-items: flex-start; gap: 16px;
-            padding: 16px 0;
-            border-bottom: 1px solid rgba(255,255,255,0.06);
-        }
-        .info-item:last-child { border-bottom: none; }
-        .info-icon {
-            width: 40px; height: 40px; min-width: 40px;
-            background: rgba(232,165,0,0.1); border-radius: 10px;
-            display: flex; align-items: center; justify-content: center;
-            font-size: 18px;
-        }
-        .info-label { font-size: 11px; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 1px; }
-        .info-value { font-size: 15px; color: var(--white); font-weight: 600; margin-top: 2px; }
+/* Testimonials */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi{background:var(--white);border:1px solid var(--line)}
+.testi-video{aspect-ratio:9/12;background:var(--ink);position:relative;display:flex;align-items:center;justify-content:center}
+.testi-video video{width:100%;height:100%;object-fit:cover}
+.play{width:64px;height:64px;background:var(--blue);display:flex;align-items:center;justify-content:center}
+.play::after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:4px}
+.testi-body{padding:20px 22px}
+.testi-body strong{font-family:var(--display);font-size:18px;display:block}
+.testi-body span{font-size:14px;color:var(--muted)}
 
-        /* ==================== SECTIONS ==================== */
-        section { padding: 100px 24px; }
-        .section-inner { max-width: 1100px; margin: 0 auto; }
-        .section-label {
-            display: inline-flex; align-items: center; gap: 8px;
-            font-size: 12px; font-weight: 700; text-transform: uppercase;
-            letter-spacing: 2px; color: var(--accent);
-            margin-bottom: 16px;
-        }
-        .section-label::before {
-            content: ''; width: 24px; height: 2px;
-            background: var(--gradient-accent); border-radius: 2px;
-        }
-        .section-title {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(28px, 4vw, 42px);
-            font-weight: 700; color: var(--dark);
-            line-height: 1.2; margin-bottom: 16px;
-        }
-        .section-subtitle {
-            font-size: 17px; color: var(--gray-500);
-            max-width: 600px; line-height: 1.7; margin-bottom: 48px;
-        }
+/* Pillars */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.pillar{padding:36px 32px 40px 0;border-right:1px solid var(--line)}
+.pillar{padding-right:24px}.pillar+.pillar{padding-left:24px}.pillar h3{font-size:24px}
+.pillar:last-child{border-right:0}
+.pillar .num{font-family:var(--display);font-weight:900;font-size:15px;color:var(--blue);margin-bottom:28px}
+.pillar h3{font-size:24px;font-weight:900;margin-bottom:14px}
+.pillar p{color:var(--muted)}
 
-        /* ==================== SOBRE ==================== */
-        .sobre { background: var(--white); }
-        .sobre-grid {
-            display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
-            align-items: center;
-        }
-        .sobre-features { display: flex; flex-direction: column; gap: 20px; }
-        .feature-card {
-            display: flex; gap: 16px; padding: 24px;
-            background: var(--gray-100); border-radius: var(--radius);
-            transition: all 0.3s;
-        }
-        .feature-card:hover { background: var(--white); box-shadow: var(--shadow-md); transform: translateX(4px); }
-        .feature-icon {
-            width: 48px; height: 48px; min-width: 48px;
-            background: var(--gradient-accent); border-radius: 12px;
-            display: flex; align-items: center; justify-content: center;
-            font-size: 22px;
-        }
-        .feature-title { font-weight: 700; color: var(--dark); margin-bottom: 4px; }
-        .feature-desc { font-size: 14px; color: var(--gray-500); }
+/* Coordinator */
+.coord{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.coord-photo{aspect-ratio:4/5;background:var(--ink-2);position:relative;display:flex;align-items:flex-end;padding:28px}
+.coord-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.coord-photo .initials{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:900;font-size:120px;color:var(--line-dark)}
+.coord-photo .signal{position:relative}
+.coord h2{font-size:clamp(32px,4vw,48px);font-weight:900}
+.coord .role{color:var(--blue);font-weight:600;margin:10px 0 26px}
+.coord p{color:#C9CED4;margin-bottom:16px}
+.creds{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin:28px 0 34px}
+.creds li{font-size:15px;padding-left:22px;position:relative;color:var(--paper)}
+.creds li::before{content:"";position:absolute;left:0;top:8px;width:10px;height:10px;background:var(--blue)}
+.quote{font-family:var(--display);font-size:24px;font-weight:700;line-height:1.3;border-left:8px solid var(--blue);padding-left:22px;color:var(--paper);margin-top:8px}
 
-        /* ==================== DIFERENCIAIS ==================== */
-        .diferenciais { background: var(--gray-100); }
-        .diff-grid {
-            display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
-        }
-        .diff-card {
-            background: var(--white); padding: 36px 28px;
-            border-radius: var(--radius); border: 1px solid rgba(0,0,0,0.05);
-            transition: all 0.3s; position: relative; overflow: hidden;
-        }
-        .diff-card::before {
-            content: ''; position: absolute; top: 0; left: 0; right: 0;
-            height: 3px; background: var(--gradient-accent);
-            transform: scaleX(0); transform-origin: left;
-            transition: transform 0.3s;
-        }
-        .diff-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
-        .diff-card:hover::before { transform: scaleX(1); }
-        .diff-number {
-            font-size: 48px; font-weight: 800;
-            background: var(--gradient-accent);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-            background-clip: text; line-height: 1; margin-bottom: 16px;
-        }
-        .diff-card h3 { font-size: 18px; color: var(--dark); margin-bottom: 8px; }
-        .diff-card p { font-size: 14px; color: var(--gray-500); }
+/* Pilot timeline */
+.pilot-intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-bottom:64px}
+.pilot-intro p{font-size:19px;color:var(--muted)}
+.pilot-intro ul{list-style:none;display:grid;gap:12px}
+.pilot-intro li{padding:16px 20px;background:var(--white);border:1px solid var(--line);font-weight:500}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.step{padding:28px 22px 0 0;position:relative}
+.step-bar{height:10px;background:var(--blue);margin-bottom:24px}
+.step:nth-child(2) .step-bar{width:85%}.step:nth-child(3) .step-bar{width:70%}
+.step:nth-child(4) .step-bar{width:55%}.step:nth-child(5) .step-bar{width:40%}
+.step .when{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.step h4{font-size:21px;font-weight:800;margin:8px 0 10px}
+.step p{font-size:15px;color:var(--muted)}
 
-        /* ==================== GRADE CURRICULAR ==================== */
-        .grade { background: var(--white); }
-        .grade-grid {
-            display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px;
-        }
-        .grade-item {
-            display: flex; align-items: center; gap: 16px;
-            padding: 20px 24px; background: var(--gray-100);
-            border-radius: var(--radius); transition: all 0.2s;
-            border-left: 3px solid transparent;
-        }
-        .grade-item:hover {
-            background: var(--white); box-shadow: var(--shadow-md);
-            border-left-color: var(--accent);
-        }
-        .grade-num {
-            width: 36px; height: 36px; min-width: 36px;
-            background: var(--primary); color: var(--white);
-            border-radius: 8px; display: flex; align-items: center; justify-content: center;
-            font-size: 13px; font-weight: 800;
-        }
-        .grade-name { font-weight: 600; color: var(--dark); font-size: 14px; }
-        .grade-ch { font-size: 12px; color: var(--gray-500); margin-top: 2px; }
+/* AI track */
+.track{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line-dark)}
+.ws{background:var(--ink);padding:40px 34px}
+.ws .num{font-family:var(--display);font-weight:900;font-size:64px;line-height:1;color:var(--blue)}
+.ws h3{font-size:26px;font-weight:900;margin:20px 0 12px}
+.ws p{color:var(--muted-dark);font-size:16px}
+.ws .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ws .tags span{font-size:13px;border:1px solid var(--line-dark);padding:5px 10px;color:#C9CED4}
 
-        /* ==================== COORDENAÇÃO ==================== */
-        .coordenacao { background: var(--gray-100); }
-        .coord-card {
-            display: grid; grid-template-columns: 300px 1fr; gap: 48px;
-            background: var(--white); border-radius: 20px;
-            overflow: hidden; box-shadow: var(--shadow-md);
-        }
-        .coord-photo {
-            background: var(--gradient-hero);
-            display: flex; align-items: center; justify-content: center;
-            padding: 40px; min-height: 350px;
-        }
-        .coord-photo-placeholder {
-            width: 180px; height: 180px; border-radius: 50%;
-            background: rgba(255,255,255,0.1); border: 3px solid var(--accent);
-            display: flex; align-items: center; justify-content: center;
-            font-size: 64px; color: var(--accent-light);
-        }
-        .coord-info { padding: 40px 40px 40px 0; }
-        .coord-name {
-            font-family: 'Playfair Display', serif;
-            font-size: 28px; color: var(--dark); margin-bottom: 4px;
-        }
-        .coord-title { color: var(--accent); font-weight: 600; margin-bottom: 20px; }
-        .coord-bio { color: var(--gray-500); margin-bottom: 24px; font-size: 15px; }
-        .coord-links { display: flex; gap: 12px; flex-wrap: wrap; }
-        .coord-link {
-            display: inline-flex; align-items: center; gap: 6px;
-            padding: 8px 16px; background: var(--gray-100);
-            border-radius: 8px; font-size: 13px; color: var(--primary);
-            text-decoration: none; font-weight: 600; transition: all 0.2s;
-        }
-        .coord-link:hover { background: var(--primary); color: var(--white); }
+/* Curriculum */
+.curr{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.curr-col{background:var(--white);border:1px solid var(--line);padding:30px}
+.curr-col h3{font-size:20px;font-weight:800;margin-bottom:6px}
+.curr-col .period{font-size:14px;color:var(--blue);font-weight:600;margin-bottom:18px}
+.curr-col ul{list-style:none}
+.curr-col li{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.curr-col li.ws-item{font-weight:700;color:var(--blue)}
+.curr-note{margin-top:22px;font-size:14px;color:var(--muted)}
 
-        /* ==================== INVESTIMENTO ==================== */
-        .investimento { background: var(--white); }
-        .invest-card {
-            max-width: 700px; margin: 0 auto;
-            background: var(--gradient-hero); border-radius: 24px;
-            padding: 48px; color: var(--white); position: relative; overflow: hidden;
-        }
-        .invest-card::before {
-            content: ''; position: absolute; top: -50%; right: -20%;
-            width: 400px; height: 400px; border-radius: 50%;
-            background: rgba(232,165,0,0.08);
-        }
-        .invest-header { text-align: center; margin-bottom: 36px; position: relative; }
-        .invest-price {
-            font-size: 48px; font-weight: 800; color: var(--accent-light);
-        }
-        .invest-price small { font-size: 18px; font-weight: 400; color: rgba(255,255,255,0.6); }
-        .invest-details {
-            display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
-            position: relative;
-        }
-        .invest-detail {
-            background: rgba(255,255,255,0.08); border-radius: var(--radius);
-            padding: 20px; text-align: center;
-        }
-        .invest-detail-label { font-size: 12px; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 1px; }
-        .invest-detail-value { font-size: 22px; font-weight: 700; margin-top: 4px; }
+/* How it works */
+.how{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
+.how div{padding:30px 26px;border-right:1px solid var(--line);background:var(--white)}
+.how div:last-child{border-right:0}
+.how strong{display:block;font-family:var(--display);font-size:24px;font-weight:900;margin-bottom:8px}
+.how span{font-size:15px;color:var(--muted)}
+.faculty{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 34px;font-family:var(--display);font-weight:800;font-size:20px;color:var(--muted)}
+.faculty small{font-family:var(--body);font-weight:500;font-size:15px;color:var(--ink);width:100%}
 
-        /* ==================== PROCESSO SELETIVO ==================== */
-        .processo { background: var(--gray-100); }
-        .timeline { max-width: 700px; margin: 0 auto; }
-        .timeline-item {
-            display: flex; gap: 24px; padding-bottom: 32px;
-            position: relative;
-        }
-        .timeline-item:not(:last-child)::after {
-            content: ''; position: absolute; left: 23px; top: 48px;
-            bottom: 0; width: 2px; background: var(--gray-300);
-        }
-        .timeline-dot {
-            width: 48px; height: 48px; min-width: 48px;
-            background: var(--gradient-accent); border-radius: 50%;
-            display: flex; align-items: center; justify-content: center;
-            font-weight: 800; color: var(--primary); font-size: 16px;
-            position: relative; z-index: 2;
-        }
-        .timeline-content {
-            background: var(--white); padding: 20px 24px;
-            border-radius: var(--radius); flex: 1;
-            box-shadow: var(--shadow-sm);
-        }
-        .timeline-title { font-weight: 700; color: var(--dark); margin-bottom: 4px; }
-        .timeline-desc { font-size: 14px; color: var(--gray-500); }
-        .timeline-date {
-            display: inline-block; margin-top: 8px;
-            padding: 4px 12px; background: rgba(232,165,0,0.1);
-            border-radius: 6px; font-size: 12px; font-weight: 700; color: var(--accent);
-        }
+/* Investment */
+.invest{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.price{background:var(--blue);color:#fff;padding:48px}
+.price .lbl{font-size:15px;font-weight:600;opacity:.85}
+.price .val{font-family:var(--display);font-weight:900;font-size:76px;line-height:1;margin:12px 0}
+.price .val small{font-size:28px}
+.price ul{list-style:none;margin:24px 0 32px;display:grid;gap:8px;font-size:15px}
+.price ul li::before{content:"■ ";font-size:10px;vertical-align:2px}
+.price .btn{background:var(--ink);color:#fff}
+.price .btn:hover{background:#000}
 
-        /* ==================== DOCUMENTOS ==================== */
-        .documentos-grid {
-            display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px;
-        }
-        .doc-card {
-            display: flex; flex-direction: column; align-items: center;
-            padding: 28px 20px; background: var(--gray-100);
-            border-radius: var(--radius); text-align: center;
-            transition: all 0.3s; text-decoration: none; color: inherit;
-            border: 2px solid transparent;
-        }
-        .doc-card:hover { border-color: var(--accent); background: var(--white); box-shadow: var(--shadow-md); }
-        .doc-icon { font-size: 36px; margin-bottom: 12px; }
-        .doc-name { font-weight: 700; color: var(--dark); font-size: 14px; margin-bottom: 4px; }
-        .doc-size { font-size: 12px; color: var(--gray-500); }
-        .doc-btn {
-            margin-top: 12px; padding: 8px 16px;
-            background: var(--primary); color: var(--white);
-            border-radius: 6px; font-size: 12px; font-weight: 700;
-        }
+/* Enrollment steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
+.st{border-top:2px solid var(--paper);padding-top:22px}
+.st::before{counter-increment:s;content:"0" counter(s);font-family:var(--display);font-weight:900;font-size:40px;color:var(--blue);display:block;margin-bottom:12px}
+.st h4{font-size:20px;font-weight:800;margin-bottom:8px}
+.st p{font-size:15px;color:var(--muted-dark)}
+.docs{margin-top:56px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.docs span{font-size:15px;color:var(--muted-dark);margin-right:8px}
+.docs a{font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--line-dark);padding:10px 16px}
+.docs a:hover{border-color:var(--blue);color:#fff}
 
-        /* ==================== FAQ ==================== */
-        .faq { background: var(--white); }
-        .faq-grid { max-width: 800px; margin: 0 auto; }
-        .faq-item {
-            border-bottom: 1px solid var(--gray-300);
-            overflow: hidden;
-        }
-        .faq-question {
-            display: flex; justify-content: space-between; align-items: center;
-            padding: 20px 0; cursor: pointer;
-            font-weight: 600; color: var(--dark); font-size: 16px;
-            background: none; border: none; width: 100%; text-align: left;
-            font-family: inherit;
-        }
-        .faq-question:hover { color: var(--primary); }
-        .faq-arrow {
-            font-size: 20px; transition: transform 0.3s;
-            color: var(--accent); min-width: 24px; text-align: center;
-        }
-        .faq-item.open .faq-arrow { transform: rotate(45deg); }
-        .faq-answer {
-            max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
-            color: var(--gray-500); font-size: 15px; line-height: 1.7;
-        }
-        .faq-item.open .faq-answer { max-height: 500px; }
-        .faq-answer-inner { padding: 0 0 20px; }
+/* FAQ */
+.faq{max-width:860px}
+.qa{border-top:1px solid var(--line)}
+.qa:last-child{border-bottom:1px solid var(--line)}
+.qa button{width:100%;background:none;border:0;text-align:left;font-family:var(--display);font-weight:800;font-size:20px;padding:24px 48px 24px 0;cursor:pointer;position:relative;color:var(--ink)}
+.qa button::after{content:"+";position:absolute;right:4px;top:18px;font-size:30px;font-weight:400;color:var(--blue);transition:transform .2s}
+.qa.open button::after{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.qa.open .ans{max-height:400px}
+.qa .ans p{padding:0 0 24px;color:var(--muted)}
 
-        /* ==================== INSCRICAO ==================== */
-        .inscricao {
-            background: var(--gradient-hero); color: var(--white);
-            padding: 100px 24px;
-        }
-        .inscricao .section-label { color: var(--accent-light); }
-        .inscricao .section-label::before { background: var(--accent-light); }
-        .inscricao .section-title { color: var(--white); }
-        .inscricao .section-subtitle { color: rgba(255,255,255,0.6); }
-        .form-container {
-            max-width: 800px; margin: 0 auto;
-            background: var(--white); border-radius: 20px;
-            overflow: hidden; box-shadow: var(--shadow-xl);
-        }
-        .form-placeholder {
-            padding: 60px 40px; text-align: center; color: var(--gray-500);
-        }
-        .form-placeholder p { margin-bottom: 16px; }
-        .form-placeholder code {
-            display: block; background: var(--gray-100);
-            padding: 16px; border-radius: 8px; font-size: 13px;
-            color: var(--primary); word-break: break-all;
-        }
+/* Final CTA + footer */
+.final{background:var(--blue);color:#fff;padding:96px 0;text-align:left}
+.final h2{font-size:clamp(34px,5vw,64px);font-weight:900;max-width:900px}
+.final p{font-size:19px;margin:20px 0 36px;opacity:.9}
+.final .btn-ink:hover{background:#000}
+.final .btn-ghost:hover{background:#fff;color:var(--blue);border-color:#fff}
+footer{background:var(--ink);color:var(--muted-dark);padding:56px 0 40px;font-size:14px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.foot h4{color:var(--paper);font-size:15px;margin-bottom:14px}
+.foot a{display:block;text-decoration:none;margin-bottom:8px}
+.foot a:hover{color:var(--paper)}
+.foot-bottom{margin-top:44px;padding-top:24px;border-top:1px solid var(--line-dark);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
 
-        /* ==================== FOOTER ==================== */
-        .footer {
-            background: var(--dark); color: rgba(255,255,255,0.6);
-            padding: 60px 24px 30px;
-        }
-        .footer-inner {
-            max-width: 1100px; margin: 0 auto;
-            display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;
-        }
-        .footer-brand { font-size: 18px; font-weight: 700; color: var(--white); margin-bottom: 12px; }
-        .footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
-        .footer-social { display: flex; gap: 12px; }
-        .footer-social a {
-            width: 40px; height: 40px; border-radius: 10px;
-            background: rgba(255,255,255,0.08);
-            display: flex; align-items: center; justify-content: center;
-            text-decoration: none; font-size: 18px; transition: all 0.2s;
-        }
-        .footer-social a:hover { background: var(--accent); }
-        .footer h4 { color: var(--white); font-size: 14px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; }
-        .footer-links { list-style: none; }
-        .footer-links li { margin-bottom: 10px; }
-        .footer-links a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 14px; transition: color 0.2s; }
-        .footer-links a:hover { color: var(--accent-light); }
-        .footer-bottom {
-            max-width: 1100px; margin: 40px auto 0;
-            padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08);
-            text-align: center; font-size: 13px;
-        }
-
-        /* ==================== COUNTDOWN ==================== */
-        .countdown-bar {
-            position: fixed; bottom: 0; left: 0; right: 0; z-index: 999;
-            background: var(--accent); padding: 12px 24px;
-            text-align: center; color: var(--primary); font-weight: 700;
-            font-size: 14px; box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
-            display: flex; justify-content: center; align-items: center; gap: 16px;
-        }
-        .countdown-bar a {
-            background: var(--primary); color: var(--white);
-            padding: 8px 20px; border-radius: 8px; text-decoration: none;
-            font-weight: 700; font-size: 13px;
-        }
-
-        /* ==================== RESPONSIVE ==================== */
-        @media (max-width: 968px) {
-            .hero-inner { grid-template-columns: 1fr; }
-            .hero-card { margin-top: 40px; }
-            .sobre-grid { grid-template-columns: 1fr; }
-            .diff-grid { grid-template-columns: 1fr; }
-            .coord-card { grid-template-columns: 1fr; }
-            .coord-info { padding: 32px; }
-            .coord-photo { min-height: 250px; }
-            .footer-inner { grid-template-columns: 1fr; }
-            .invest-details { grid-template-columns: 1fr; }
-        }
-        @media (max-width: 768px) {
-            .nav-links { display: none; }
-            .mobile-toggle { display: block; }
-            .nav-links.open {
-                display: flex; flex-direction: column;
-                position: absolute; top: 70px; left: 0; right: 0;
-                background: var(--primary); padding: 16px;
-                border-top: 1px solid rgba(255,255,255,0.1);
-            }
-            .hero { padding: 100px 16px 60px; }
-            .hero-stats { flex-wrap: wrap; gap: 20px; }
-            .hero-buttons { flex-direction: column; }
-            .btn { justify-content: center; }
-            section { padding: 60px 16px; }
-            .grade-grid { grid-template-columns: 1fr; }
-            .documentos-grid { grid-template-columns: 1fr 1fr; }
-        }
-
-        /* ==================== FLOATING WHATSAPP ==================== */
-        .whatsapp-float {
-            position: fixed; bottom: 70px; right: 24px; z-index: 998;
-            width: 56px; height: 56px; background: #25d366;
-            border-radius: 50%; display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            text-decoration: none; font-size: 28px;
-            transition: all 0.3s;
-        }
-        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
-    </style>
+@media (max-width:1100px){.brand small{display:none}}
+@media (max-width:960px){
+  .brand span{font-size:14px}
+  section{padding:76px 0}
+  .hero-grid,.coord,.pilot-intro,.invest{grid-template-columns:1fr}
+  .hero-facts{border-left:0;padding-left:0;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark);padding-top:28px}
+  .testi-grid,.pillars,.track,.curr{grid-template-columns:1fr}
+  .pillar,.pillar+.pillar{padding:30px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .timeline{grid-template-columns:1fr;gap:8px}
+  .step .step-bar{width:100%!important}
+  .how,.steps{grid-template-columns:1fr 1fr}
+  .how div{border-bottom:1px solid var(--line)}
+  .foot{grid-template-columns:1fr}
+  .creds{grid-template-columns:1fr}
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--ink);flex-direction:column;align-items:flex-start;padding:20px 24px 28px;gap:18px;border-bottom:1px solid var(--line-dark)}
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+  .testi-video{aspect-ratio:16/12}
+}
+@media (max-width:560px){
+  .brand span{max-width:170px}
+  .hero-facts{grid-template-columns:1fr}
+  .how,.steps{grid-template-columns:1fr}
+  .price{padding:34px}
+  .price .val{font-size:58px}
+}
+</style>
 </head>
 <body>
 
-<!-- NAVIGATION -->
-<nav class="nav" id="navbar">
-    <div class="nav-inner">
-        <a href="#" class="nav-brand">
-            <div class="nav-brand-icon">ME</div>
-            <span class="nav-brand-text">MBA Marketing Estratégico | FACE/UFG</span>
-        </a>
-        <div class="nav-links" id="navLinks">
-            <a href="#sobre">Sobre</a>
-            <a href="#grade">Grade</a>
-            <a href="#coordenacao">Coordenador</a>
-            <a href="#investimento">Investimento</a>
-            <a href="#processo">Processo</a>
-            <a href="#faq">FAQ</a>
-            <a href="#inscricao" class="nav-cta btn">Inscreva-se</a>
-        </div>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
-            <span></span><span></span><span></span>
-        </button>
+<!-- Marca HI-Lab (SVG fiel ao logo): reutilizada no topo e no rodapé -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="hilab" viewBox="292 96 696 450">
+    <rect x="292" y="96" width="90" height="450" fill="currentColor"/>
+    <rect x="478" y="96" width="90" height="450" fill="currentColor"/>
+    <rect x="760" y="96" width="228" height="90" fill="currentColor"/>
+    <rect x="830" y="186" width="90" height="270" fill="currentColor"/>
+    <rect x="760" y="456" width="228" height="90" fill="currentColor"/>
+    <g fill="#0B5BFF">
+      <rect x="382" y="276" width="240" height="90"/><rect x="646" y="276" width="82" height="90"/>
+      <rect x="752" y="276" width="54" height="90"/><rect x="830" y="276" width="36" height="90"/>
+      <rect x="890" y="276" width="24" height="90"/><rect x="938" y="276" width="16" height="90"/>
+      <rect x="978" y="276" width="10" height="90"/>
+    </g>
+  </symbol>
+</svg>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="#" class="brand" aria-label="Início">
+      <svg style="color:#F5F4F1"><use href="#hilab"/></svg>
+      <span>MBA em Marketing Estratégico<small>FACE/UFG · Uma iniciativa do HI-Lab</small></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#pilares">O MBA</a>
+      <a href="#piloto">Projeto Piloto</a>
+      <a href="#ia">Trilha de IA</a>
+      <a href="#coordenacao">Coordenação</a>
+      <a href="#investimento">Investimento</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#inscricao" class="btn btn-primary">Pré-inscrição</a>
     </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+  </div>
 </nav>
 
 <!-- HERO -->
-<section class="hero" id="hero">
-    <div class="hero-pattern"></div>
-    <div class="hero-inner">
-        <div>
-            <div class="hero-badge">
-                <span class="pulse"></span>
-                Inscrições Abertas — Turma 2026
-            </div>
-            <h1>MBA em <span>Marketing Estratégico</span></h1>
-            <p class="hero-subtitle">
-                Estratégia, dados, comportamento do consumidor e inovação. Tudo o que você precisa para liderar o marketing que o mercado exige agora.
-            </p>
-            <div class="hero-stats">
-                <div>
-                    <span class="hero-stat-value">365h</span>
-                    <span class="hero-stat-label">Carga horária</span>
-                </div>
-                <div>
-                    <span class="hero-stat-value">50</span>
-                    <span class="hero-stat-label">Vagas</span>
-                </div>
-            </div>
-            <div class="hero-buttons">
-                <a href="#inscricao" class="btn btn-primary">Quero me inscrever &rarr;</a>
-                <a href="#sobre" class="btn btn-outline">Conhecer o curso</a>
-            </div>
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="tag"><b></b>Turma 4 · Aula inaugural em 12 de março de 2027</div>
+        <h1>O MBA de marketing que você <em>aplica no seu trabalho</em> desde a primeira aula.</h1>
+        <p class="hero-lead">Ferramentas práticas, uma trilha de inteligência artificial e, no lugar do TCC tradicional, um piloto real com resultado medido. Certificado de especialização da Universidade Federal de Goiás.</p>
+        <div class="hero-ctas">
+          <a href="#inscricao" class="btn btn-primary">Quero fazer minha pré-inscrição <span class="arrow">→</span></a>
+          <a href="#depoimentos" class="btn btn-ghost">Ver depoimentos</a>
         </div>
-        <div class="hero-card">
-            <div class="hero-card-header">Informações rápidas</div>
-            <div class="info-item">
-                <div class="info-icon">&#128197;</div>
-                <div>
-                    <div class="info-label">Início das aulas</div>
-                    <div class="info-value">Maio de 2026</div>
-                </div>
-            </div>
-            <div class="info-item">
-                <div class="info-icon">&#128336;</div>
-                <div>
-                    <div class="info-label">Horário</div>
-                    <div class="info-value">Sextas 19h00 - 22h30 | Sábados 8h - 12h30, e eventualmente 14h - 18h</div>
-                </div>
-            </div>
-            <div class="info-item">
-                <div class="info-icon">&#127891;</div>
-                <div>
-                    <div class="info-label">Frequência</div>
-                    <div class="info-value">Quinzenal</div>
-                </div>
-            </div>
-            <div class="info-item">
-                <div class="info-icon">&#127963;</div>
-                <div>
-                    <div class="info-label">Local</div>
-                    <div class="info-value">FACE — Universidade Federal de Goiás</div>
-                </div>
-            </div>
-            <div class="info-item">
-                <div class="info-icon">&#128176;</div>
-                <div>
-                    <div class="info-label">Investimento</div>
-                    <div class="info-value">20x de R$ 549,99</div>
-                </div>
-            </div>
-        </div>
+        <!-- AJUSTAR: prazo e número de vagas -->
+        <p class="hero-note">Pré-inscrições abertas. Turma com vagas limitadas.</p>
+      </div>
+      <div class="hero-facts">
+        <div class="fact"><strong>18 meses</strong><span>encontros quinzenais, sexta à noite e sábado de manhã</span></div>
+        <div class="fact"><strong>3 workshops</strong><span>imersivos de IA aplicada ao marketing</span></div>
+        <div class="fact"><strong>1 piloto real</strong><span>com resultado medido, para o seu portfólio</span></div>
+      </div>
     </div>
+    <div class="hero-mark">
+      <span>Universidade Federal de Goiás · Faculdade de Administração, Ciências Contábeis e Ciências Econômicas</span>
+      <div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</header>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Quem já passou por aqui</div>
+      <h2>Ouça quem fez o MBA.</h2>
+      <p>Egressos das turmas anteriores contam o que aprenderam e o que levaram para o trabalho.</p>
+    </div>
+    <!-- AJUSTAR: trocar cada bloco .play por <video src="depoimento-1.mp4" controls playsinline preload="metadata"></video> e preencher nome e cargo -->
+    <div class="testi-grid">
+      <div class="testi"><div class="testi-video"><div class="play"></div></div><div class="testi-body"><strong>Nome do egresso</strong><span>Cargo · Empresa · Turma 1</span></div></div>
+      <div class="testi"><div class="testi-video"><div class="play"></div></div><div class="testi-body"><strong>Nome do egresso</strong><span>Cargo · Empresa · Turma 2</span></div></div>
+      <div class="testi"><div class="testi-video"><div class="play"></div></div><div class="testi-body"><strong>Nome do egresso</strong><span>Cargo · Empresa · Turma 3</span></div></div>
+    </div>
+  </div>
 </section>
 
-<!-- SOBRE O CURSO -->
-<section class="sobre" id="sobre">
-    <div class="section-inner">
-        <div class="sobre-grid">
-            <div>
-                <div class="section-label">Sobre o curso</div>
-                <h2 class="section-title">O MBA para quem quer liderar, não apenas acompanhar</h2>
-                <p class="section-subtitle">
-                    Um MBA que conecta ciência, mercado e prática — com professores de universidades como FGV, ESPM, PUC e IBMEC, e a chancela da UFG.
-                </p>
-                <p style="color: var(--gray-500); margin-bottom: 24px;">
-                    O curso é para quem já atua e quer se atualizar com profundidade. Combinamos prática com rigor acadêmico: estudos de caso reais, seminários com especialistas e projetos que conectam sala de aula e mercado.
-                </p>
-                <p style="color: var(--gray-500);">
-                    Professores com experiência internacional e produção científica de ponta, vindos das principais escolas de negócios do Brasil. Aqui, você aprende com quem está pesquisando e publicando sobre o que o mercado vai precisar amanhã.
-                </p>
-            </div>
-            <div class="sobre-features">
-                <div class="feature-card">
-                    <div class="feature-icon">&#128640;</div>
-                    <div>
-                        <div class="feature-title">Visão Estratégica</div>
-                        <div class="feature-desc">Ferramental completo para tomada de decisão em marketing com foco em resultados organizacionais.</div>
-                    </div>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">&#129309;</div>
-                    <div>
-                        <div class="feature-title">Networking Qualificado</div>
-                        <div class="feature-desc">Conecte-se com profissionais e executivos de diversas áreas em um ambiente de troca e colaboração.</div>
-                    </div>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">&#127891;</div>
-                    <div>
-                        <div class="feature-title">Selo UFG</div>
-                        <div class="feature-desc">Certificação emitida por uma das maiores universidades federais do Brasil.</div>
-                    </div>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">&#128187;</div>
-                    <div>
-                        <div class="feature-title">Semipresencial</div>
-                        <div class="feature-desc">Formato quinzenal (sextas e sábados) que se adapta à rotina de profissionais ativos no mercado.</div>
-                    </div>
-                </div>
-            </div>
-        </div>
+<!-- PILARES -->
+<section class="white" id="pilares">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Por que este MBA</div>
+      <h2>Menos teoria pela teoria. Mais decisão com evidência.</h2>
+      <p>Para quem está construindo a carreira em marketing e quer sair com experiência real, não só com mais um certificado.</p>
     </div>
-</section>
-
-<!-- DIFERENCIAIS -->
-<section class="diferenciais" id="diferenciais">
-    <div class="section-inner">
-        <div class="section-label">Diferenciais</div>
-        <h2 class="section-title">Por que escolher nosso MBA?</h2>
-        <p class="section-subtitle">Combinamos excelência acadêmica com aplicação prática para entregar resultados reais na sua carreira.</p>
-        <div class="diff-grid">
-            <div class="diff-card">
-                <div class="diff-number">01</div>
-                <h3>Corpo Docente com Experiência Internacional</h3>
-                <p>Professores doutores com produção científica internacional e experiência de mercado comprovada.</p>
-            </div>
-            <div class="diff-card">
-                <div class="diff-number">02</div>
-                <h3>Metodologia Prática</h3>
-                <p>Estudos de caso reais, seminários aplicados e projetos que conectam teoria à prática empresarial.</p>
-            </div>
-            <div class="diff-card">
-                <div class="diff-number">03</div>
-                <h3>Universidade Federal</h3>
-                <p>Credibilidade e reconhecimento nacional de uma das maiores instituições públicas do Brasil.</p>
-            </div>
-            <div class="diff-card">
-                <div class="diff-number">04</div>
-                <h3>Formato Flexível</h3>
-                <p>Aulas quinzenais com professores da UFG, ESPM, FGV-SP, PUC-PR, IBMEC e muitas outras.</p>
-            </div>
-            <div class="diff-card">
-                <div class="diff-number">05</div>
-                <h3>Investimento Acessível</h3>
-                <p>Qualidade de universidade federal com investimento competitivo.</p>
-            </div>
-            <div class="diff-card">
-                <div class="diff-number">06</div>
-                <h3>Comunidade Alumni</h3>
-                <p>Rede de ex-alunos atuantes em posições estratégicas no mercado goiano e nacional.</p>
-            </div>
-        </div>
+    <div class="pillars">
+      <div class="pillar"><div class="num">01</div><h3>Ferramenta toda semana</h3><p>Cada disciplina termina com uma ferramenta que você aplica no trabalho na segunda-feira seguinte. Ao final, você terá uma caixa de ferramentas completa de marketing estratégico.</p></div>
+      <div class="pillar"><div class="num">02</div><h3>Trilha de IA no Marketing</h3><p>Três workshops imersivos levam você do uso básico da IA até agentes e automação, sempre aplicados a problemas reais de marketing.</p></div>
+      <div class="pillar"><div class="num">03</div><h3>Piloto no lugar do TCC</h3><p>Seu grupo testa uma solução real numa empresa, mede o resultado e decide se vale escalar. Você sai com um caso de portfólio para entrevistas e processos seletivos.</p></div>
+      <div class="pillar"><div class="num">04</div><h3>Rede que abre portas</h3><p>Convivência com professores de ESPM, FGV, PUCPR, IBMEC e Deloitte, colegas de várias empresas, visitas técnicas e a comunidade de egressos das turmas anteriores.</p></div>
     </div>
-</section>
-
-<!-- GRADE CURRICULAR -->
-<section class="grade" id="grade">
-    <div class="section-inner">
-        <div class="section-label">Grade curricular</div>
-        <h2 class="section-title">O que você vai aprender</h2>
-        <p class="section-subtitle">365 horas de conteúdo distribuídas em disciplinas que cobrem desde estratégia de marketing até análise de dados e comportamento do consumidor.</p>
-
-        <div class="grade-grid">
-            <div class="grade-item">
-                <div class="grade-num">01</div>
-                <div><div class="grade-name">Liderança: Competências e Engajamento</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">02</div>
-                <div><div class="grade-name">Processo Criativo</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">03</div>
-                <div><div class="grade-name">Design de Serviços</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">04</div>
-                <div><div class="grade-name">Comunicação Estratégica</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">05</div>
-                <div><div class="grade-name">Marketing Pessoal</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">06</div>
-                <div><div class="grade-name">Diagnóstico Organizacional</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">07</div>
-                <div><div class="grade-name">Cenários Econômicos</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">08</div>
-                <div><div class="grade-name">Inteligência de Negócios</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">09</div>
-                <div><div class="grade-name">Dados, Pesquisa e Tendência</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">10</div>
-                <div><div class="grade-name">Economia Comportamental e Decisões do Consumidor</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">11</div>
-                <div><div class="grade-name">Gamificação e Inovação</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">12</div>
-                <div><div class="grade-name">Customer Experience Design</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">13</div>
-                <div><div class="grade-name">Branding</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">14</div>
-                <div><div class="grade-name">Mídia Social, SEO e Conteúdo</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">15</div>
-                <div><div class="grade-name">Marketing Analytics</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">16</div>
-                <div><div class="grade-name">Experimentos em Marketing</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">17</div>
-                <div><div class="grade-name">Formação de Preço de Venda</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">18</div>
-                <div><div class="grade-name">Cultura e Consumo</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">19</div>
-                <div><div class="grade-name">Jogo de Empresas</div></div>
-            </div>
-            <div class="grade-item">
-                <div class="grade-num">20</div>
-                <div><div class="grade-name">3 Workshops de Marketing Estratégico</div></div>
-            </div>
-        </div>
-        <p style="margin-top: 24px; font-size: 13px; color: var(--gray-500); text-align: center;">
-            * Grade curricular sujeita a ajustes. Consulte o edital completo na seção de downloads.
-        </p>
-    </div>
+  </div>
 </section>
 
 <!-- COORDENAÇÃO -->
-<section class="coordenacao" id="coordenacao">
-    <div class="section-inner">
-        <div class="section-label">Coordenação</div>
-        <h2 class="section-title">Conheça o Coordenador</h2>
-        <p class="section-subtitle">Liderança acadêmica com experiência em pesquisa e mercado.</p>
-        <div class="coord-card">
-            <div class="coord-photo">
-                <!-- Substituir pelo <img> com foto real -->
-                <div class="coord-photo-placeholder">RL</div>
-            </div>
-            <div class="coord-info">
-                <h3 class="coord-name">Prof. Dr. Ricardo Limongi</h3>
-                <p class="coord-title">Coordenador do MBA em Marketing Estratégico</p>
-                <p class="coord-bio">
-                    Professor da Faculdade de Administração, Ciências Contábeis e Ciências Econômicas (FACE) da Universidade Federal de Goiás, e Professor Visitante na Universidade del Pacífico no Peru e na Universidade de Santiago do Chile. Doutor em Administração pela FGV-SP com estágio na Cornell University.
-                </p>
-                <p class="coord-bio">
-                    Atua como pesquisador e coordenador do HiLab — Hybrid Intelligence Laboratory, desenvolvendo projetos de Inteligência Artificial e Humana.
-                </p>
-                <div class="coord-links">
-                    <a href="https://instagram.com/hilab.ufg" target="_blank" class="coord-link">&#128247; @hilab.ufg</a>
-                    <a href="mailto:hilab.face@ufg.br" class="coord-link">&#9993; hilab.face@ufg.br</a>
-                    <a href="tel:+5562992434060" class="coord-link">&#128222; (62) 99243-4060</a>
-                </div>
-            </div>
-        </div>
+<section class="dark" id="coordenacao">
+  <div class="wrap coord">
+    <div class="coord-photo">
+      <!-- AJUSTAR: trocar por <img src="ricardo-limongi.jpg" alt="Prof. Dr. Ricardo Limongi"> -->
+      <div class="initials">RL</div>
+      <div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </div>
+    <div>
+      <div class="eyebrow">Coordenação</div>
+      <h2>Prof. Dr. Ricardo Limongi</h2>
+      <p class="role">Coordenador do MBA em Marketing Estratégico</p>
+      <p>Professor da FACE/UFG, pesquiso como a inteligência artificial está mudando a forma como consumidores decidem e como empresas fazem marketing. Coordeno o HI-Lab, o Laboratório de Inteligência Híbrida da UFG, onde testamos na prática o encontro entre inteligência humana e artificial.</p>
+      <ul class="creds">
+        <li>Doutor em Administração pela FGV-SP, com estágio na Cornell University</li>
+        <li>Editor-chefe da Brazilian Administration Review (BAR/ANPAD)</li>
+        <li>Diretor de Comunicação e Publicação da ANPAD a partir de 2027</li>
+        <li>Professor visitante no Peru e no Chile</li>
+      </ul>
+      <p class="quote">"Criei este MBA para levar ao mercado o que testamos na pesquisa, com rigor e aplicação imediata."</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETO PILOTO -->
+<section id="piloto">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Projeto Piloto</div>
+      <h2>Seu TCC é um piloto real, com resultado medido.</h2>
+    </div>
+    <div class="pilot-intro">
+      <p>Em grupos de 2 ou 3, vocês escolhem um problema de marketing na empresa de um dos integrantes, desenham uma solução, testam por algumas semanas e medem o que mudou. Um piloto bem desenhado vale mesmo quando o resultado surpreende: o que conta é decidir com base em evidência. Você sai com um caso real de portfólio, pronto para apresentar em entrevistas, processos seletivos e no LinkedIn.</p>
+      <ul>
+        <li>Teste A/B de anúncio, página ou e-mail</li>
+        <li>Nova oferta, preço ou pacote</li>
+        <li>Novo canal ou linha de conteúdo</li>
+        <li>Automação com IA no atendimento ou em vendas</li>
+      </ul>
+    </div>
+    <div class="timeline">
+      <div class="step"><div class="step-bar"></div><div class="when">Mar a mai 2027</div><h4>Formação</h4><p>Grupos montados e empresa escolhida.</p></div>
+      <div class="step"><div class="step-bar"></div><div class="when">Até o Workshop 1</div><h4>Diagnóstico</h4><p>Problema, métrica principal e ponto de partida.</p></div>
+      <div class="step"><div class="step-bar"></div><div class="when">Até o Workshop 2</div><h4>Desenho</h4><p>Hipótese e plano de teste registrados em uma página.</p></div>
+      <div class="step"><div class="step-bar"></div><div class="when">Início de 2028</div><h4>Piloto</h4><p>A solução roda na empresa por algumas semanas.</p></div>
+      <div class="step"><div class="step-bar"></div><div class="when">Workshop 3 em diante</div><h4>Decisão</h4><p>Resultado, análise e a escolha: escalar, ajustar ou parar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRILHA DE IA -->
+<section class="dark" id="ia">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Trilha de IA no Marketing</div>
+      <h2>Três workshops. Do insight aos agentes.</h2>
+      <p>Encontros presenciais e imersivos, conectados ao seu Projeto Piloto e, sempre que possível, com visitas a empresas.</p>
+    </div>
+    <div class="track">
+      <div class="ws"><div class="num">01</div><h3>IA para entender o mercado</h3><p>Como usar IA para gerar insights, ouvir o consumidor e testar ideias antes de investir.</p><div class="tags"><span>Pesquisa com IA</span><span>Social listening</span><span>Personas sintéticas</span></div></div>
+      <div class="ws"><div class="num">02</div><h3>IA para criar e testar</h3><p>Conteúdo, criativos e busca em assistentes de IA, sempre com experimentos para saber o que de fato funciona.</p><div class="tags"><span>Conteúdo</span><span>Busca em IA</span><span>Experimentos</span></div></div>
+      <div class="ws"><div class="num">03</div><h3>Agentes e automação</h3><p>Agentes no atendimento e no CRM, automação de processos de marketing, com governança e responsabilidade.</p><div class="tags"><span>Agentes de IA</span><span>Automação</span><span>Ética e LGPD</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GRADE -->
+<section class="white" id="grade">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Percurso</div>
+      <h2>365 horas organizadas em três ciclos.</h2>
+      <p>Cada ciclo fecha com um workshop de IA e uma etapa do seu Projeto Piloto.</p>
+    </div>
+    <div class="curr">
+      <div class="curr-col"><h3>Ciclo 1 · Pessoas e criatividade</h3><div class="period">2027, primeiro semestre</div>
+        <ul><li>Liderança: Competências e Engajamento</li><li>Processo Criativo</li><li>Design de Serviços</li><li>Comunicação Estratégica</li><li>Marketing Pessoal</li><li class="ws-item">Workshop 1 · IA para entender o mercado</li></ul></div>
+      <div class="curr-col"><h3>Ciclo 2 · Mercado e decisão</h3><div class="period">2027, segundo semestre</div>
+        <ul><li>Diagnóstico Organizacional</li><li>Cenários Econômicos</li><li>Inteligência de Negócios</li><li>Dados, Pesquisa e Tendências</li><li>Economia Comportamental e Decisões do Consumidor</li><li class="ws-item">Workshop 2 · IA para criar e testar</li></ul></div>
+      <div class="curr-col"><h3>Ciclo 3 · Marca, dados e resultado</h3><div class="period">2028</div>
+        <ul><li>Gamificação e Inovação</li><li>Customer Experience Design</li><li>Branding</li><li>Mídia Social, SEO e Conteúdo</li><li>Marketing Analytics</li><li>Experimentos em Marketing</li><li>Formação de Preço de Venda</li><li>Cultura e Consumo</li><li>Jogo de Empresas</li><li class="ws-item">Workshop 3 · Agentes e automação</li><li>Projeto Piloto (TCC)</li></ul></div>
+    </div>
+    <p class="curr-note">A ordem das disciplinas pode ser ajustada pela coordenação. As regras oficiais estão no edital.</p>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="formato">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Como funciona</div>
+      <h2>Feito para quem trabalha.</h2>
+      <p>Semipresencial: os professores convidados de outras instituições dão aula ao vivo, online. Workshops, visitas e encontros de integração acontecem presencialmente na FACE/UFG, no Campus Samambaia.</p>
+    </div>
+    <div class="how">
+      <div><strong>12/03/2027</strong><span>aula inaugural presencial</span></div>
+      <div><strong>Quinzenal</strong><span>sextas das 19h às 22h30 e sábados das 8h às 12h30</span></div>
+      <div><strong>18 meses</strong><span>365 horas, com o piloto incluído</span></div>
+      <div><strong>UFG</strong><span>certificado de especialização lato sensu</span></div>
+    </div>
+    <div class="faculty">
+      <small>Professores da UFG e convidados de instituições e empresas como:</small>
+      ESPM <span>·</span> PUCPR <span>·</span> FGV <span>·</span> IBMEC <span>·</span> Deloitte
+    </div>
+  </div>
 </section>
 
 <!-- INVESTIMENTO -->
-<section class="investimento" id="investimento">
-    <div class="section-inner">
-        <div class="section-label">Investimento</div>
-        <h2 class="section-title">Invista na sua carreira</h2>
-        <p class="section-subtitle">Qualidade de universidade federal com investimento acessível.</p>
-        <div class="invest-card">
-            <div class="invest-header">
-                <p style="color: rgba(255,255,255,0.6); font-size: 14px; margin-bottom: 8px;">Valor total do curso</p>
-                <div class="invest-price">20x R$ 549,99</div>
-            </div>
-            <div class="invest-details">
-                <div class="invest-detail">
-                    <div class="invest-detail-label">Matrícula</div>
-                    <div class="invest-detail-value">1x R$ 549,99</div>
-                </div>
-                <div class="invest-detail">
-                    <div class="invest-detail-label">Mensalidades</div>
-                    <div class="invest-detail-value">19x R$ 549,99</div>
-                </div>
-                <div class="invest-detail">
-                    <div class="invest-detail-label">Carga horária</div>
-                    <div class="invest-detail-value">365 horas</div>
-                </div>
-                <div class="invest-detail">
-                    <div class="invest-detail-label">Duração</div>
-                    <div class="invest-detail-value">~18 meses</div>
-                </div>
-            </div>
-        </div>
+<section class="white" id="investimento">
+  <div class="wrap invest">
+    <div class="section-head" style="margin-bottom:0">
+      <div class="eyebrow">Investimento</div>
+      <h2>Certificado da UFG. Investimento de pós de mercado.</h2>
+      <p>Você estuda numa universidade federal, com professores de instituições de referência, pagando parcelas que cabem no orçamento de quem está crescendo na carreira.</p>
+      <p style="font-size:16px">10% das vagas são reservadas para servidores da UFG, conforme o edital.</p>
     </div>
-</section>
-
-<!-- PROCESSO SELETIVO -->
-<section class="processo" id="processo">
-    <div class="section-inner">
-        <div class="section-label">Processo seletivo</div>
-        <h2 class="section-title">Como se inscrever</h2>
-        <p class="section-subtitle">O processo é simples e 100% online. Siga as etapas abaixo:</p>
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-dot">1</div>
-                <div class="timeline-content">
-                    <div class="timeline-title">Reúna os documentos</div>
-                    <div class="timeline-desc">Prepare: RG + CPF, Certificado de Graduação (frente e verso), Currículo Vitae, Termo de Ciência do Edital (assinado) e Ficha de Inscrição (preenchida e assinada). Baixe os modelos na seção Downloads.</div>
-                </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-dot">2</div>
-                <div class="timeline-content">
-                    <div class="timeline-title">Preencha o formulário de inscrição</div>
-                    <div class="timeline-desc">Acesse o formulário online abaixo, preencha seus dados e faça o upload de todos os documentos digitalizados.</div>
-                    <span class="timeline-date">Inscrições abertas</span>
-                </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-dot">3</div>
-                <div class="timeline-content">
-                    <div class="timeline-title">Análise e Seleção</div>
-                    <div class="timeline-desc">A coordenação analisará seu currículo com base nos critérios do edital (experiência profissional, formação acadêmica, atuação em gestão, entre outros).</div>
-                </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-dot">4</div>
-                <div class="timeline-content">
-                    <div class="timeline-title">Resultado e Matrícula</div>
-                    <div class="timeline-desc">Os aprovados serão convocados para efetuar a matrícula mediante pagamento da primeira parcela e entrega de documentos originais para conferência.</div>
-                    <span class="timeline-date">Início das aulas: Maio 2026</span>
-                </div>
-            </div>
-        </div>
+    <div class="price">
+      <div class="lbl">20 parcelas de</div>
+      <div class="val"><small>R$</small> 549,99</div>
+      <!-- AJUSTAR: incluir condição para grupos ou pagamento à vista, se houver -->
+      <ul><li>1 matrícula e 19 mensalidades</li><li>Boleto ou Pix</li><li>Processo seletivo 100% online</li></ul>
+      <a href="#inscricao" class="btn">Quero fazer minha pré-inscrição <span class="arrow">→</span></a>
     </div>
-</section>
-
-<!-- DOWNLOADS -->
-<section class="downloads" id="downloads" style="background: var(--white);">
-    <div class="section-inner">
-        <div class="section-label">Downloads</div>
-        <h2 class="section-title">Documentos importantes</h2>
-        <p class="section-subtitle">Baixe os documentos necessários para sua inscrição.</p>
-        <div class="documentos-grid">
-            <!-- ATENÇÃO: Substituir os hrefs pelos links reais dos PDFs hospedados -->
-            <a href="https://github.com/ricardolimongi/mba-marketing-ufg/raw/main/edital_mba_marketing_t2026.pdf" target="_blank" class="doc-card">
-                <div class="doc-icon">&#128220;</div>
-                <div class="doc-name">Edital T2026</div>
-                <div class="doc-size">Edital completo do processo seletivo</div>
-                <div class="doc-btn">Baixar PDF</div>
-            </a>
-            <a href="https://github.com/ricardolimongi/mba-marketing-ufg/raw/main/ficha_inscricao_t2026.pdf" target="_blank" class="doc-card">
-                <div class="doc-icon">&#128203;</div>
-                <div class="doc-name">Ficha de Inscrição</div>
-                <div class="doc-size">Preencher e assinar antes do envio</div>
-                <div class="doc-btn">Baixar PDF</div>
-            </a>
-            <a href="https://github.com/ricardolimongi/mba-marketing-ufg/raw/main/termo_ciencia_edital_t2026.pdf" target="_blank" class="doc-card">
-                <div class="doc-icon">&#128221;</div>
-                <div class="doc-name">Termo de Ciência</div>
-                <div class="doc-size">Preencher e assinar antes do envio</div>
-                <div class="doc-btn">Baixar PDF</div>
-            </a>
-        </div>
-    </div>
-</section>
-
-<!-- FAQ -->
-<section class="faq" id="faq">
-    <div class="section-inner">
-        <div class="section-label">Dúvidas frequentes</div>
-        <h2 class="section-title">Perguntas e Respostas</h2>
-        <p class="section-subtitle">Encontre respostas para as principais dúvidas sobre o MBA.</p>
-        <div class="faq-grid">
-            <div class="faq-item">
-                <button class="faq-question">
-                    Qual o público-alvo do MBA?
-                    <span class="faq-arrow">+</span>
-                </button>
-                <div class="faq-answer"><div class="faq-answer-inner">O curso é destinado a profissionais — executivos ou empreendedores — que atuam direta ou indiretamente na área de Marketing e buscam capacitação estratégica para tomada de decisão.</div></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">
-                    Qual a frequência das aulas?
-                    <span class="faq-arrow">+</span>
-                </button>
-                <div class="faq-answer"><div class="faq-answer-inner">Encontros quinzenais às sextas-feiras (19h às 22h30) e sábados (8h às 12h30). Eventualmente há aulas no período da tarde do sábado (14h às 18h).</div></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">
-                    Posso me inscrever se ainda não concluí a graduação?
-                    <span class="faq-arrow">+</span>
-                </button>
-                <div class="faq-answer"><div class="faq-answer-inner">Sim, desde que apresente uma declaração de que concluirá a graduação antes do início do curso. O diploma reconhecido pelo MEC deverá ser entregue até a data de início das aulas.</div></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">
-                    O certificado é reconhecido pelo MEC?
-                    <span class="faq-arrow">+</span>
-                </button>
-                <div class="faq-answer"><div class="faq-answer-inner">Sim. O MBA é um curso de pós-graduação lato sensu emitido pela Universidade Federal de Goiás, reconhecida pelo MEC. O certificado tem validade em todo o território nacional.</div></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">
-                    Qual a forma de pagamento?
-                    <span class="faq-arrow">+</span>
-                </button>
-                <div class="faq-answer"><div class="faq-answer-inner">O investimento total é de 20 parcelas de R$ 549,99 (1 parcela de matrícula + 19 mensalidades). O pagamento é feito via boleto bancário e pix.</div></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">
-                    Há reserva de vagas para servidores da UFG?
-                    <span class="faq-arrow">+</span>
-                </button>
-                <div class="faq-answer"><div class="faq-answer-inner">Sim. 10% das vagas são reservadas para servidores técnico-administrativos e docentes da UFG, conforme previsto no edital.</div></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">
-                    Qual a duração total do curso?
-                    <span class="faq-arrow">+</span>
-                </button>
-                <div class="faq-answer"><div class="faq-answer-inner">O curso tem duração aproximada de 18 meses, com 365 horas de carga horária total, incluindo disciplinas teóricas, práticas e o Trabalho de Conclusão de Curso.</div></div>
-            </div>
-        </div>
-    </div>
+  </div>
 </section>
 
 <!-- INSCRIÇÃO -->
-<section class="inscricao" id="inscricao">
-    <div class="section-inner" style="text-align: center;">
-        <div class="section-label">Inscreva-se agora</div>
-        <h2 class="section-title">Garanta sua vaga na Turma 2026</h2>
-        <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">
-            Preencha o formulário abaixo com seus dados e envie os documentos necessários. Vagas limitadas!
-        </p>
-        <div class="form-container">
-            <!--
-            =============================================================
-            INSTRUÇÕES PARA EMBUTIR O GOOGLE FORM:
-
-            1. Crie o Google Form (veja a estrutura sugerida no documento)
-            2. No Google Forms, clique em "Enviar" > aba "<>"
-            3. Copie o código do iframe
-            4. Substitua o conteúdo abaixo pelo iframe copiado
-
-            Exemplo:
-            <iframe src="https://docs.google.com/forms/d/e/SEU_ID_AQUI/viewform?embedded=true"
-                    width="100%" height="1200" frameborder="0"
-                    marginheight="0" marginwidth="0"
-                    style="min-height: 1200px;">
-                Carregando…
-            </iframe>
-            =============================================================
-            -->
-            <div class="form-placeholder">
-                <div style="font-size: 48px; margin-bottom: 16px;">&#128221;</div>
-                <h3 style="color: var(--dark); margin-bottom: 8px;">Formulário de Inscrição</h3>
-                <br>
-                <a href="https://forms.gle/w9E4qxRfVVhUFSLF6" target="_blank" class="btn btn-primary" style="display: inline-flex;">
-                    Acessar formulário externo &rarr;
-                </a>
-            </div>
-        </div>
+<section class="dark" id="inscricao">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Como entrar</div>
+      <h2>Comece pela pré-inscrição. Leva um minuto.</h2>
+      <p>Depois dela, a coordenação entra em contato pelo WhatsApp e envia o link para os documentos.</p>
     </div>
+    <div class="steps">
+      <div class="st"><h4>Pré-inscrição</h4><p>Nome, contato e um pouco sobre você.</p></div>
+      <div class="st"><h4>Conversa</h4><p>Tiramos suas dúvidas pelo WhatsApp.</p></div>
+      <div class="st"><h4>Documentos</h4><p>Envio online de documentos, ficha e termo.</p></div>
+      <div class="st"><h4>Matrícula</h4><p>Análise de currículo e matrícula dos aprovados.</p></div>
+    </div>
+    <div class="hero-ctas" style="margin-top:48px">
+      <!-- AJUSTAR: link do novo formulário de pré-inscrição -->
+      <a href="https://forms.gle/w9E4qxRfVVhUFSLF6" target="_blank" rel="noopener" class="btn btn-primary">Fazer minha pré-inscrição <span class="arrow">→</span></a>
+      <a href="https://wa.me/5562992434060?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20MBA%20em%20Marketing%20Estrat%C3%A9gico%20da%20UFG." target="_blank" rel="noopener" class="btn btn-ghost">Falar no WhatsApp</a>
+    </div>
+    <!-- AJUSTAR: trocar pelos PDFs da Turma 4 -->
+    <div class="docs">
+      <span>Documentos:</span>
+      <a href="https://github.com/ricardolimongi/mba-marketing-ufg/raw/main/edital_mba_marketing_t2026.pdf">Edital</a>
+      <a href="https://github.com/ricardolimongi/mba-marketing-ufg/raw/main/ficha_inscricao_t2026.pdf">Ficha de inscrição</a>
+      <a href="https://github.com/ricardolimongi/mba-marketing-ufg/raw/main/termo_ciencia_edital_t2026.pdf">Termo de ciência</a>
+    </div>
+  </div>
 </section>
 
-<!-- FOOTER -->
-<footer class="footer">
-    <div class="footer-inner">
-        <div>
-            <div class="footer-brand">MBA em Marketing Estratégico</div>
-            <p class="footer-desc">
-                Faculdade de Administração, Ciências Contábeis e Ciências Econômicas (FACE)<br>
-                Universidade Federal de Goiás (UFG)<br>
-                Campus Samambaia, Goiânia - GO
-            </p>
-            <div class="footer-social">
-                <a href="https://instagram.com/hilab.ufg" target="_blank" title="Instagram">&#128247;</a>
-            </div>
-        </div>
-        <div>
-            <h4>Links rápidos</h4>
-            <ul class="footer-links">
-                <li><a href="#sobre">Sobre o Curso</a></li>
-                <li><a href="#grade">Grade Curricular</a></li>
-                <li><a href="#coordenacao">Coordenador</a></li>
-                <li><a href="#investimento">Investimento</a></li>
-                <li><a href="#processo">Processo Seletivo</a></li>
-                <li><a href="#downloads">Downloads</a></li>
-            </ul>
-        </div>
-        <div>
-            <h4>Contato</h4>
-            <ul class="footer-links">
-                <li><a href="mailto:hilab.face@ufg.br">hilab.face@ufg.br</a></li>
-                <li><a href="tel:+5562992434060">(62) 99243-4060</a></li>
-                <li><a href="https://instagram.com/hilab.ufg" target="_blank">@hilab.ufg</a></li>
-                <li><a href="https://hilab.face.ufg.br" target="_blank">hilab.face.ufg.br</a></li>
-            </ul>
-        </div>
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Dúvidas</div>
+      <h2>Perguntas frequentes</h2>
     </div>
-    <div class="footer-bottom">
-        &copy; 2026 MBA em Marketing Estratégico — FACE/UFG. Todos os direitos reservados.
+    <div class="faq">
+      <div class="qa"><button>Preciso trabalhar com marketing?</button><div class="ans"><p>Não necessariamente. O curso recebe recém-formados, analistas, gestores e empreendedores que atuam ou querem atuar com marketing e decidir melhor com estratégia e dados.</p></div></div>
+      <div class="qa"><button>Como funciona o Projeto Piloto se eu não tiver empresa?</button><div class="ans"><p>Os grupos têm de 2 a 3 pessoas, e basta que um integrante leve o problema de uma empresa. Se você não tiver uma, entra no grupo de um colega.</p></div></div>
+      <div class="qa"><button>As aulas são presenciais ou online?</button><div class="ans"><p>O curso é semipresencial. Professores convidados de outras instituições dão aula ao vivo, online. Workshops, visitas e encontros de integração são presenciais na FACE/UFG.</p></div></div>
+      <div class="qa"><button>Quais são os horários?</button><div class="ans"><p>Encontros quinzenais às sextas, das 19h às 22h30, e aos sábados, das 8h às 12h30. Eventualmente há aulas no sábado à tarde, das 14h às 18h.</p></div></div>
+      <div class="qa"><button>O certificado é reconhecido?</button><div class="ans"><p>Sim. É um certificado de especialização lato sensu emitido pela Universidade Federal de Goiás, com validade nacional.</p></div></div>
+      <div class="qa"><button>Ainda não terminei a graduação. Posso me inscrever?</button><div class="ans"><p>Sim, desde que apresente uma declaração de que concluirá a graduação antes do início do curso. O diploma deverá ser entregue até a data de início das aulas.</p></div></div>
+      <div class="qa"><button>Quanto custa e como pago?</button><div class="ans"><p>São 20 parcelas de R$ 549,99 (1 matrícula e 19 mensalidades), por boleto ou Pix.</p></div></div>
+      <div class="qa"><button>Há vagas para servidores da UFG?</button><div class="ans"><p>Sim. 10% das vagas são reservadas para servidores técnico-administrativos e docentes da UFG, conforme o edital.</p></div></div>
     </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <div class="signal" aria-hidden="true" style="margin-bottom:36px"><i style="background:#fff"></i><i style="background:#fff"></i><i style="background:#fff"></i><i style="background:#fff"></i><i style="background:#fff"></i><i style="background:#fff"></i><i style="background:#fff"></i></div>
+    <h2>A Turma 4 começa em 12 de março de 2027.</h2>
+    <p>Garanta seu lugar e comece a aplicar já no primeiro encontro.</p>
+    <div class="hero-ctas">
+      <a href="https://forms.gle/w9E4qxRfVVhUFSLF6" target="_blank" rel="noopener" class="btn btn-ink">Fazer minha pré-inscrição <span class="arrow">→</span></a>
+      <a href="https://wa.me/5562992434060" target="_blank" rel="noopener" class="btn btn-ghost">Falar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <svg style="height:34px;width:53px;color:#F5F4F1;margin-bottom:18px"><use href="#hilab"/></svg>
+        <p>MBA em Marketing Estratégico, uma iniciativa do HI-Lab, Laboratório de Inteligência Híbrida da Faculdade de Administração, Ciências Contábeis e Ciências Econômicas da Universidade Federal de Goiás.</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="https://wa.me/5562992434060" target="_blank" rel="noopener">WhatsApp (62) 99243-4060</a>
+        <a href="mailto:hilab.face@ufg.br">hilab.face@ufg.br</a>
+        <a href="https://instagram.com/hilab.ufg" target="_blank" rel="noopener">@hilab.ufg</a>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <a href="https://hilab.face.ufg.br" target="_blank" rel="noopener">HI-Lab</a>
+        <a href="#inscricao">Pré-inscrição</a>
+        <a href="#faq">Perguntas frequentes</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2027 FACE/UFG · HI-Lab</span>
+      <span>FACE/UFG · Campus Samambaia · Goiânia, GO</span>
+    </div>
+  </div>
 </footer>
 
-<!-- COUNTDOWN BAR -->
-<div class="countdown-bar">
-    <span>&#128293; Inscrições abertas — Vagas limitadas para a Turma 2026!</span>
-    <a href="#inscricao">Inscreva-se agora</a>
-</div>
-
-<!-- WHATSAPP FLOAT -->
-<!-- ATENÇÃO: Substitua o número de WhatsApp se necessário -->
-<a href="https://wa.me/5562992434060?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20MBA%20em%20Marketing%20Estrat%C3%A9gico%20da%20UFG." class="whatsapp-float" target="_blank" title="Fale conosco no WhatsApp">
-    &#128172;
+<a class="wa-float" href="https://wa.me/5562992434060?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20MBA%20em%20Marketing%20Estrat%C3%A9gico%20da%20UFG." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.7 11-10.7s11 4.8 11 10.7S22.1 26.4 16 26.4zm6-8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
 
 <script>
-    // Navbar scroll effect
-    window.addEventListener('scroll', () => {
-        document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
-    });
-
-    // Mobile menu toggle
-    document.getElementById('mobileToggle').addEventListener('click', () => {
-        document.getElementById('navLinks').classList.toggle('open');
-    });
-
-    // Close mobile menu on link click
-    document.querySelectorAll('.nav-links a').forEach(link => {
-        link.addEventListener('click', () => {
-            document.getElementById('navLinks').classList.remove('open');
-        });
-    });
-
-    // FAQ accordion
-    document.querySelectorAll('.faq-question').forEach(btn => {
-        btn.addEventListener('click', () => {
-            const item = btn.parentElement;
-            const wasOpen = item.classList.contains('open');
-            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
-            if (!wasOpen) item.classList.add('open');
-        });
-    });
-
-    // Smooth scroll for anchor links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            e.preventDefault();
-            const target = document.querySelector(this.getAttribute('href'));
-            if (target) {
-                const offset = 80;
-                const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
-                window.scrollTo({ top, behavior: 'smooth' });
-            }
-        });
-    });
+document.querySelectorAll('.qa button').forEach(function(b){
+  b.addEventListener('click',function(){b.parentElement.classList.toggle('open');});
+});
+var mb=document.getElementById('menuBtn'),nl=document.getElementById('navLinks');
+mb.addEventListener('click',function(){nl.classList.toggle('open');});
+nl.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nl.classList.remove('open');});});
 </script>
-
 </body>
 </html>
