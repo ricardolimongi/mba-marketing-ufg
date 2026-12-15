@@ -81,7 +81,9 @@ section{padding:104px 0}
 .hero-mark .signal{flex:1;justify-content:flex-end}
 
 /* Testimonials */
-.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+@media(max-width:1080px){.testi-grid{grid-template-columns:repeat(2,minmax(0,420px));justify-content:center}}
+@media(max-width:600px){.testi-grid{grid-template-columns:1fr}}
 .testi{background:var(--white);border:1px solid var(--line)}
 .testi-video{aspect-ratio:9/16;background:var(--ink);position:relative;display:flex;align-items:center;justify-content:center}
 .testi-video video,.testi-video iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
@@ -206,7 +208,7 @@ footer{background:var(--ink);color:var(--muted-dark);padding:56px 0 40px;font-si
   section{padding:76px 0}
   .hero-grid,.coord,.pilot-intro,.invest{grid-template-columns:1fr}
   .hero-facts{border-left:0;padding-left:0;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark);padding-top:28px}
-  .testi-grid,.pillars,.track,.curr{grid-template-columns:1fr}
+  .pillars,.track,.curr{grid-template-columns:1fr}
   .pillar,.pillar+.pillar{padding:30px 0;border-right:0;border-bottom:1px solid var(--line)}
   .timeline{grid-template-columns:1fr;gap:8px}
   .step .step-bar{width:100%!important}
@@ -306,6 +308,7 @@ footer{background:var(--ink);color:var(--muted-dark);padding:56px 0 40px;font-si
       <div class="testi"><div class="testi-video"><iframe src="https://www.youtube-nocookie.com/embed/knFHkjQvM4s" title="Depoimento de José Neto, egresso da Turma 3" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="testi-body"><strong>José Neto</strong><span>Analista de Marketing · Höhl John Deere · Turma 3</span></div></div>
       <div class="testi"><div class="testi-video"><iframe src="https://www.youtube-nocookie.com/embed/O5CrfA0Qv2k" title="Depoimento de Gabriel Viana, egresso da Turma 3" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="testi-body"><strong>Gabriel Viana</strong><span>Comunicólogo · Hugol · Turma 3</span></div></div>
       <div class="testi"><div class="testi-video"><iframe src="https://www.youtube-nocookie.com/embed/Cys7kvwfA9k" title="Depoimento de Thiago Andrade, egresso da Turma 2" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="testi-body"><strong>Thiago Andrade</strong><span>Fotografia, conteúdo e marketing esportivo · Turma 2</span></div></div>
+      <div class="testi"><div class="testi-video"><iframe src="https://www.youtube-nocookie.com/embed/0ePgmghgLNQ" title="Depoimento de Myrelle Brito, Turma 2" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="testi-body"><strong>Myrelle Brito</strong><span>Consultora e Estrategista de Mídia Digital · M.B Mídia Digital · Turma 2</span></div></div>
     </div>
   </div>
 </section>
